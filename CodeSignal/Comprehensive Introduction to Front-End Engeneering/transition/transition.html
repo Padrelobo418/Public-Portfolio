@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- <style>
+    div {
+        width: 100px;
+        height: 100px;
+        background: red;
+    }
+
+    div:hover {
+        width: 200px;
+        /* Set the transition property under :hover */
+        transition: width 2s;
+    }
+
+    div:active {
+        width: 300px;
+        /* Transition is not specified under :active, so no transition will occur */
+    }
+</style>
+ -->
+<style>
+    div {
+        width: 100px;
+        height: 100px;
+        background: red;
+    }
+
+    div:hover {
+        width: 200px;
+        transition: 2s;
+    }
+
+    div:active {
+        width: 300px;
+        transition: 0s;
+    }
+</style>
+
+<body>
+    <div>Click and hold, or hover over me.</div>
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        div {
+            /* The element is initially invisible */
+            opacity: 0;
+            /* The element will slowly become visible over 2 seconds */
+            transition: opacity 2s;
+        }
+
+        div:hover {
+            /* The element is visible when hovered over */
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- A piece of text that becomes readable only when hovered -->
+    <div>This is my fading text.</div>
+</body>
+
+</html>

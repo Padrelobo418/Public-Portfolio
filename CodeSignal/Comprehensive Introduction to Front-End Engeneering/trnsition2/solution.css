@@ -1,0 +1,12 @@
+.colorful-square {
+    width: 150px;
+    height: 150px;
+    background-color: violet;
+    transition: background-color 2s, transform 2s;
+}
+
+.colorful-square:hover {
+    background-color: orange;
+    transform: scale(1.2);
+    /* The square grows bigger when you hover over it! */
+}

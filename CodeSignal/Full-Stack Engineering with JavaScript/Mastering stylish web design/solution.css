@@ -1,0 +1,39 @@
+/* TODO: Set the position for your blog post preview and initiate an animation with suitable properties */
+
+/* TODO: Define your @keyframes for the glowing effect your post preview should have */
+
+.post-preview {
+    position: relative;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 24px;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.post-preview:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    animation: glow-effect 0.5s infinite alternate;
+
+}
+
+@keyframes glow-effect {
+    from {
+        box-shadow: 0 0 5px #39ff14;
+        text-shadow: 0 0 5px #39ff14;
+    }
+
+    to {
+        color: #39ff14;
+        box-shadow: 0 0 10px #39ff14,
+            0 0 25px #39ff14,
+            0 0 50px rgba(57, 255, 20, 0.6);
+        text-shadow: 0 0 10px #39ff14,
+            0 0 25px #39ff14;
+    }
+}
