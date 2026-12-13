@@ -1,0 +1,43 @@
+#root {
+    min-width: 100vh;
+    margin: 0 auto;
+    height: 100vh;
+    background-color: #27667B;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: #143D60;
+
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(35%, 1fr));
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.error:active {
+    background-color: red;
+    color: white;
+}
+
+.success:active {
+    background-color: green;
+    color: white;
+}
+
+h1,
+h2,
+p {
+    color: blanchedalmond;
+}
